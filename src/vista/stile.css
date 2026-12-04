@@ -64,3 +64,10 @@ canvas {
   vertical-align: middle;
   border-radius: 3px;
 }
+
+.messaggio {
+  margin: 0;
+  min-height: 1.4em;
+  font-style: italic;
+  color: #ffe9a8;
+}

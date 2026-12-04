@@ -28,3 +28,12 @@ export const MAPPA = {
   tentativiMassimi: 30,
   semeMassimo: 999_999,
 } as const;
+
+export const NEBBIA = {
+  raggioIniziale: 2, // all'inizio si vede entro 2 caselle dall'accampamento
+} as const;
+
+export const ESPLORATORE = {
+  passiPerTurno: 3, // passi in orizzontale e verticale, aggirando l'acqua
+  raggioVista: 2, // caselle scoperte intorno a dove passa
+} as const;
